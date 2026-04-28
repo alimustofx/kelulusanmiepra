@@ -134,7 +134,15 @@
                     {{ $statusTitle }}
                 </h2>
                 <p class="text-slate-400 text-sm leading-relaxed">{{ $statusDesc }}</p>
+                <div class="mt-4 pt-4 border-t border-white/[0.05] flex items-start gap-3">
+                    <i data-lucide="info" class="w-4 h-4 text-blue-400 mt-0.5"></i>
+                    <p class="text-slate-400 text-[11px] leading-relaxed italic">
+                        Surat Keterangan Lulus (SKL) diberikan kepada orang tua pada tanggal <br> <span class="text-slate-200 font-semibold shadow-sm">7 Mei 2026</span>.
+                    </p>
+                </div>
             </div>
+
+            
 
             <div class="animate-item delay-3 flex justify-end">
                 <p class="text-right text-slate-500 text-[10px] uppercase tracking-widest font-semibold">
